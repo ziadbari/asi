@@ -1,0 +1,6 @@
+public class far {
+    public static void main(String[]args) {
+        System.out.println("hurrah!!!");
+    }
+}
+
